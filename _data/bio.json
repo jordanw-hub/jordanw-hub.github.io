@@ -13,13 +13,12 @@
     ]
   },
   "interests": [
-    { "name": "Quantum Computing" },
-    { "name": "3D Graphics" }
+    { "name": "" }
   ],
   "skills": [
     {
       "name": "Languages and Frameworks",
-      "keywords": [ "C", "C++", "Java", "Kotlin", "JavaScript", "TypeScript", "Postgres", "Prisma ORM, Migrate" ]
+      "keywords": [ "C", "C++", "Java", "Kotlin", "JavaScript", "TypeScript", "Next.js", "Postgres", "Prisma ORM, Migrate" ]
     },
     {
       "name": "Toolsets/OS",
@@ -53,7 +52,7 @@
       "company": "",
       "position": "",
       "website": "",
-      "startDate": "2015-08-01",
+      "startDate": "",
       "endDate": "Present",
       "summary": "",
       "highlights": [
