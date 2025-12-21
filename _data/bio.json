@@ -21,8 +21,8 @@
       "keywords": [ "C", "C++", "Java", "Kotlin", "JavaScript", "TypeScript", "Next.js", "Postgres", "Prisma ORM, Migrate" ]
     },
     {
-      "name": "Toolsets/OS",
-      "keywords": [ "MacOS", "Windows", "Git/GitHub", "g++" ]
+      "name": "Toolsets",
+      "keywords": [ "Git/GitHub", "GitHub Actions", "Vercel", "gcc/g++" ]
     }
   ],
   "education": [
