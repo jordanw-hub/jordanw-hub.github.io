@@ -5,11 +5,11 @@
     "picture": "https://github.com/jordanw-hub.png",
     "email": "jordanww@hawaii.edu",
     "website": "https://jordanw-hub.github.io",
-    "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii. I expect to graduate in Fall, 2027.",
+    "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii. I expect to graduate in Spring, 2028.",
     "location": { "address": "", "postalCode": "", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
     "profiles": [
       { "network": "github", "username": "jordanw-hub", "url": "https://github.com/jordanw-hub"},
-      { "network": "linkedin", "username": "jordan-wong-914320381", "url": "https://www.linkedin.com/mwlite/profile/in/jordan-wong-914320381" }
+      { "network": "linkedin", "username": "jordan-wong-914320381", "url": "https://www.linkedin.com/in/jordan-wong-a20107432/" }
     ]
   },
   "interests": [
@@ -18,7 +18,7 @@
   "skills": [
     {
       "name": "Languages and Frameworks",
-      "keywords": [ "C", "C++", "Java", "Kotlin", "JavaScript", "TypeScript", "Next.js", "Postgres", "Prisma ORM, Migrate" ]
+      "keywords": [ "C", "C++", "Java", "Kotlin", "JavaScript", "TypeScript", "Next.js", "Postgres", "Prisma ORM" ]
     },
     {
       "name": "Toolsets",
@@ -28,11 +28,12 @@
   "education": [
     {
       "institution": "University of Hawaii, Honolulu, HI",
-      "area": "Computer Science (expected Fall, 2027)",
+      "area": "Computer Science (expected Spring, 2028)",
       "studyType": "B.S.",
       "startDate": "2025-08-25",
       "endDate": "Present",
       "courses": [
+        "ICS 311"
       ]
     },
     {
