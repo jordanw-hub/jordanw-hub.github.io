@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Smart Questions, Good Answers"
+title: "[Sample] Smart Questions, Good Answers"
 # All dates must be YYYY-MM-DD format!
 date: 2015-09-08
 published: false
@@ -55,7 +55,7 @@ Thanks for your help!
 
 While the heading of his question could be better, it does convey what he’s trying to figure out. Usually something as brief as “python date of previous month” is what other users would enter in as search terms on Google, making it easily found. Another good thing about the question is that it’s not just a question. The asker shows what he or she has done and that he or she has put in some effort to answer the question. And while it may not be as important as the question itself, the asker shows courtesy, which does increase the chance of getting an answer.
 
-```
+```text
 A: datetime and the datetime.timedelta classes are your friend.
 
 1. find today
@@ -74,14 +74,14 @@ Like this:
  >>>
 
 ```
- 
+
 The asker received six possible answers, and he or she was successful in inciting discussion from multiple users. The answers themselves were clear and were devoid of the rumored sarcasm and hostility of “hackers.” Since I myself have referenced this page and found it useful, I can confidently say that it is a good question.
 
-## The foolproof way to get ignored.
+## The foolproof way to get ignored
 
 While there are decent questions that benefit everyone, there are those one can ask to create an entirely different effect. In the following example, a user asks how he would, in short, create a desktop application with Facebook.
 
-```
+```text
 Q: Facebook Desktop Notifier
 
 I am a beginner programmer that have never used anything other than what's included in a language.
