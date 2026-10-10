@@ -12,7 +12,7 @@ labels:
   - Postgres
   - Prisma
   - GitHub
-summary: "A responsive web application for event scheduling at UH Mānoa that my team developed in ICS 314."
+summary: "A responsive web application for event scheduling at UH Mānoa."
 ---
 
 <img class="img-fluid" src="../img/warriorhub/warriorhub-home.png" alt="A screenshot of the WarriorHub home page.">
