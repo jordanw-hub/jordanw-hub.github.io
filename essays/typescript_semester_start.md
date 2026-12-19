@@ -5,10 +5,11 @@ type: essay
 title: "TypeScript"
 # All dates must be YYYY-MM-DD format!
 date: 2026-09-17
-published: true
+published: false
 labels:
   - TypeScript
   - JavaScript
 ---
 
-# Title
+<!-- markdownlint-disable-next-line MD025 -->
+# TypeScript
